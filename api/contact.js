@@ -72,7 +72,7 @@ export default async function handler(req, res) {
     
     await resendC.emails.send({
       to: process.env.RECEIVING_EMAIL,
-      from: `Webvertize Form ${process.env.SMTP_USER}`,
+      from: `Webvertize Form <${process.env.SMTP_USER}>`,
       subject: `Webvertize Form - ${date}`,
       html: `
         <h2>Somone filled out the form on the website and here are the details:</h2>
