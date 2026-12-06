@@ -30,6 +30,7 @@
     "react-hot-toast": "^2.6.0",
     "react-i18next": "^16.5.0",
     "react-router-dom": "^7.9.5",
+    "resend": "^6.42.0",
     "styled-components": "^6.1.19",
     "yet-another-react-lightbox": "^3.27.0"
   },
